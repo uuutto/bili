@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Folder Name="/src/">
+    <Project Path="src/Bili.App/Bili.App.csproj" />
+    <Project Path="src/Bili.Core/Bili.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Bili.Tests/Bili.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,15 @@
+/.build/
+/artifacts/
+/output/
+/tmp/
+**/bin/
+**/obj/
+**/.vs/
+*.user
+*.suo
+*.pfx
+*.nupkg
+*.db
+*.db-shm
+*.db-wal
+*.log
